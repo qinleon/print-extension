@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Print All Tabs",
+  "description": "One click prints all open browser tabs.",
+  "version": "1.0",
+  "permissions": ["tabs", "scripting", "downloads", "windows"],
+  "host_permissions": ["<all_urls>"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Print All Tabs"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}

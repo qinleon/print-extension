@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Print All Tabs</title>
+    <style>
+      body {
+        min-width: 220px;
+        margin: 0;
+        font-family: Arial, sans-serif;
+        padding: 16px;
+        background: #f7f7f7;
+        color: #202124;
+      }
+      button {
+        width: 100%;
+        padding: 10px;
+        border: none;
+        border-radius: 6px;
+        background: #1a73e8;
+        color: white;
+        font-size: 16px;
+        cursor: pointer;
+      }
+      button:disabled {
+        opacity: 0.6;
+        cursor: default;
+      }
+      .note {
+        margin-top: 12px;
+        font-size: 13px;
+        line-height: 1.4;
+        color: #5f6368;
+      }
+    </style>
+  </head>
+  <body>
+    <button id="capturePage" style="margin-top: 8px; background: #fbbc05">截图所有标签页</button>
+    <div id="status" class="note"></div>
+    <script src="popup.js"></script>
+  </body>
+</html>
